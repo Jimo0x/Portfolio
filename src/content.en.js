@@ -694,11 +694,13 @@ lodahs@1.0.1 (npm)
     summary: "A fork of Argus (by Ray-lea), a Windows task manager written in Rust: renamed, reduced to two languages chosen at first start, and completed with a Linux edition for Debian, Arch, Omarchy and other distributions.",
     body: [
       "Vigie starts from Argus 0.9.2, the Windows task manager by Ray-lea and its contributors, released under AGPL-3.0. The Windows application is still theirs, modified: a new identity, French or English chosen on the first screen, automatic updates and community links removed.",
-      "The Linux edition is a separate program, written for this project with egui. Collection runs on its own thread, so a slow driver or a password prompt never blocks the window. It reads /proc, /sys and systemd, and does not wake a sleeping graphics card.",
+      "The Linux edition is a separate program, written for this project with egui. Collection runs on its own thread, so a slow driver or a password prompt never blocks the window. It reads /proc, /sys and systemd, and does not wake a sleeping graphics card. Since version 1.1.0, it follows the design of Argus and keeps a history on the disk, for 7 days by default.",
     ],
     features: [
       "Language chosen at first start, or at every start on Linux",
       "Processes, performance, services, connections and startup",
+      "History page: from 5 minutes to 7 days, with the busiest programs at each moment (Linux)",
+      "Network and graphics use of each process (Linux)",
       "Specifications page without serial numbers, to copy or save as Markdown (Linux)",
       "Limit alerts, CSV export and a JSON reading on the command line (Linux)",
       "Debian and Arch packages and a generic archive; Windows installer for x64 and ARM64",

@@ -91,7 +91,7 @@
       <div class="case-text">
         <p class="case-lead">A fork of Argus (by Ray-lea), a Windows task manager written in Rust: renamed, reduced to two languages chosen at first start, and completed with a Linux edition for Debian, Arch, Omarchy and other distributions.</p>
         <p>Vigie starts from Argus 0.9.2, the Windows task manager by Ray-lea and its contributors, released under AGPL-3.0. The Windows application is still theirs, modified: a new identity, French or English chosen on the first screen, automatic updates and community links removed.</p>
-        <p>The Linux edition is a separate program, written for this project with egui. Collection runs on its own thread, so a slow driver or a password prompt never blocks the window. It reads /proc, /sys and systemd, and does not wake a sleeping graphics card.</p>
+        <p>The Linux edition is a separate program, written for this project with egui. Collection runs on its own thread, so a slow driver or a password prompt never blocks the window. It reads /proc, /sys and systemd, and does not wake a sleeping graphics card. Since version 1.1.0, it follows the design of Argus and keeps a history on the disk, for 7 days by default.</p>
       </div>
       <aside class="case-side" aria-label="Tech sheet">
         <dl class="case-meta">
@@ -100,7 +100,7 @@
           <div><dt>Technologies</dt><dd class="tags"><span>Rust</span><span>egui</span><span>GPUI</span><span>systemd</span><span>GitHub Actions</span></dd></div>
         </dl>
         <h2>Key features</h2>
-        <ul class="features"><li>Language chosen at first start, or at every start on Linux</li><li>Processes, performance, services, connections and startup</li><li>Specifications page without serial numbers, to copy or save as Markdown (Linux)</li><li>Limit alerts, CSV export and a JSON reading on the command line (Linux)</li><li>Debian and Arch packages and a generic archive; Windows installer for x64 and ARM64</li></ul>
+        <ul class="features"><li>Language chosen at first start, or at every start on Linux</li><li>Processes, performance, services, connections and startup</li><li>History page: from 5 minutes to 7 days, with the busiest programs at each moment (Linux)</li><li>Network and graphics use of each process (Linux)</li><li>Specifications page without serial numbers, to copy or save as Markdown (Linux)</li><li>Limit alerts, CSV export and a JSON reading on the command line (Linux)</li><li>Debian and Arch packages and a generic archive; Windows installer for x64 and ARM64</li></ul>
       </aside>
     </div>
     <nav class="block case-nav" aria-label="Other projects">

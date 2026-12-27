@@ -213,11 +213,13 @@ lodahs@1.0.1 (npm)
     summary: "Fork d'Argus (Ray-lea), un gestionnaire des tâches Windows en Rust : renommé, ramené à deux langues choisies au premier lancement, et complété par une édition Linux pour Debian, Arch, Omarchy et les autres distributions.",
     body: [
       "Vigie part d'Argus 0.9.2, le gestionnaire des tâches Windows de Ray-lea et de ses contributeurs, publié sous licence AGPL-3.0. L'application Windows reste la leur, modifiée : nouvelle identité, choix du français ou de l'anglais sur le premier écran, mises à jour automatiques et liens communautaires retirés.",
-      "L'édition Linux est un programme distinct, écrit pour ce projet avec egui. La collecte tourne dans son propre thread, pour qu'un pilote lent ou une demande de mot de passe ne bloque jamais la fenêtre. Elle lit /proc, /sys et systemd, et ne réveille pas une carte graphique en veille.",
+      "L'édition Linux est un programme distinct, écrit pour ce projet avec egui. La collecte tourne dans son propre thread, pour qu'un pilote lent ou une demande de mot de passe ne bloque jamais la fenêtre. Elle lit /proc, /sys et systemd, et ne réveille pas une carte graphique en veille. Depuis la version 1.1.0, elle reprend le design d'Argus et garde un historique sur le disque, 7 jours par défaut.",
     ],
     features: [
       "Langue choisie au premier lancement, ou à chaque lancement sous Linux",
       "Processus, performances, services, connexions et démarrage",
+      "Page Historique : de 5 minutes à 7 jours, avec les programmes les plus actifs à chaque instant (Linux)",
+      "Réseau et carte graphique de chaque processus (Linux)",
       "Page Spécifications sans numéro de série, à copier ou à enregistrer en Markdown (Linux)",
       "Alertes de seuil, export CSV et relevé JSON en ligne de commande (Linux)",
       "Paquets Debian, Arch et archive générique ; installeur Windows x64 et ARM64",

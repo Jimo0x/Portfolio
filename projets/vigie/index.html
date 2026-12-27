@@ -91,7 +91,7 @@
       <div class="case-text">
         <p class="case-lead">Fork d&#39;Argus (Ray-lea), un gestionnaire des tâches Windows en Rust : renommé, ramené à deux langues choisies au premier lancement, et complété par une édition Linux pour Debian, Arch, Omarchy et les autres distributions.</p>
         <p>Vigie part d&#39;Argus 0.9.2, le gestionnaire des tâches Windows de Ray-lea et de ses contributeurs, publié sous licence AGPL-3.0. L&#39;application Windows reste la leur, modifiée : nouvelle identité, choix du français ou de l&#39;anglais sur le premier écran, mises à jour automatiques et liens communautaires retirés.</p>
-        <p>L&#39;édition Linux est un programme distinct, écrit pour ce projet avec egui. La collecte tourne dans son propre thread, pour qu&#39;un pilote lent ou une demande de mot de passe ne bloque jamais la fenêtre. Elle lit /proc, /sys et systemd, et ne réveille pas une carte graphique en veille.</p>
+        <p>L&#39;édition Linux est un programme distinct, écrit pour ce projet avec egui. La collecte tourne dans son propre thread, pour qu&#39;un pilote lent ou une demande de mot de passe ne bloque jamais la fenêtre. Elle lit /proc, /sys et systemd, et ne réveille pas une carte graphique en veille. Depuis la version 1.1.0, elle reprend le design d&#39;Argus et garde un historique sur le disque, 7 jours par défaut.</p>
       </div>
       <aside class="case-side" aria-label="Fiche technique">
         <dl class="case-meta">
@@ -100,7 +100,7 @@
           <div><dt>Technologies</dt><dd class="tags"><span>Rust</span><span>egui</span><span>GPUI</span><span>systemd</span><span>GitHub Actions</span></dd></div>
         </dl>
         <h2>Points clés</h2>
-        <ul class="features"><li>Langue choisie au premier lancement, ou à chaque lancement sous Linux</li><li>Processus, performances, services, connexions et démarrage</li><li>Page Spécifications sans numéro de série, à copier ou à enregistrer en Markdown (Linux)</li><li>Alertes de seuil, export CSV et relevé JSON en ligne de commande (Linux)</li><li>Paquets Debian, Arch et archive générique ; installeur Windows x64 et ARM64</li></ul>
+        <ul class="features"><li>Langue choisie au premier lancement, ou à chaque lancement sous Linux</li><li>Processus, performances, services, connexions et démarrage</li><li>Page Historique : de 5 minutes à 7 jours, avec les programmes les plus actifs à chaque instant (Linux)</li><li>Réseau et carte graphique de chaque processus (Linux)</li><li>Page Spécifications sans numéro de série, à copier ou à enregistrer en Markdown (Linux)</li><li>Alertes de seuil, export CSV et relevé JSON en ligne de commande (Linux)</li><li>Paquets Debian, Arch et archive générique ; installeur Windows x64 et ARM64</li></ul>
       </aside>
     </div>
     <nav class="block case-nav" aria-label="Autres projets">
