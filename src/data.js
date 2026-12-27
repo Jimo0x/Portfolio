@@ -205,6 +205,27 @@ lodahs@1.0.1 (npm)
 > La Plage by Code Bar (restaurant) — Fidjrossè
 > Erevan Shopping Center (centre commercial) — Haie Vive`,
   },
+  {
+    id: "vigie",
+    name: "Vigie",
+    kind: "outil",
+    tagline: "Moniteur système natif pour Windows et Linux, en français et en anglais, dérivé d'Argus.",
+    summary: "Fork d'Argus (Ray-lea), un gestionnaire des tâches Windows en Rust : renommé, ramené à deux langues choisies au premier lancement, et complété par une édition Linux pour Debian, Arch, Omarchy et les autres distributions.",
+    body: [
+      "Vigie part d'Argus 0.9.2, le gestionnaire des tâches Windows de Ray-lea et de ses contributeurs, publié sous licence AGPL-3.0. L'application Windows reste la leur, modifiée : nouvelle identité, choix du français ou de l'anglais sur le premier écran, mises à jour automatiques et liens communautaires retirés.",
+      "L'édition Linux est un programme distinct, écrit pour ce projet avec egui. La collecte tourne dans son propre thread, pour qu'un pilote lent ou une demande de mot de passe ne bloque jamais la fenêtre. Elle lit /proc, /sys et systemd, et ne réveille pas une carte graphique en veille.",
+    ],
+    features: [
+      "Langue choisie au premier lancement, ou à chaque lancement sous Linux",
+      "Processus, performances, services, connexions et démarrage",
+      "Page Spécifications sans numéro de série, à copier ou à enregistrer en Markdown (Linux)",
+      "Alertes de seuil, export CSV et relevé JSON en ligne de commande (Linux)",
+      "Paquets Debian, Arch et archive générique ; installeur Windows x64 et ARM64",
+    ],
+    stack: ["Rust", "egui", "GPUI", "systemd", "GitHub Actions"],
+    repo: `${GH}/Vigie`,
+    images: ["projets/vigie-1.webp", "projets/vigie-2.webp", "projets/vigie-3.webp"],
+  },
 ];
 
 // le langage Vyrn et son éditeur, le lecteur de musique, puis les 30 projets Tek3 (src/data-more.js)
