@@ -228,6 +228,28 @@ lodahs@1.0.1 (npm)
     repo: `${GH}/Vigie`,
     images: ["projets/vigie-1.webp", "projets/vigie-2.webp", "projets/vigie-3.webp"],
   },
+  {
+    id: "cran",
+    name: "Cran",
+    kind: "app",
+    tagline: "Application Android d'entraînement : séances, posture et repas, avec l'analyse d'image sur le téléphone.",
+    summary: "Cran compose des séances selon les objectifs et le matériel, ajuste les charges après chaque série, analyse la posture de face et de profil et reconnaît les plats, sans compte ni serveur.",
+    body: [
+      "Cran répartit la semaine entre force, volume, HIIT, endurance et réathlétisation selon l'importance donnée à chaque objectif. Après chaque série, on note les répétitions et l'effort ressenti ; l'application en déduit la charge suivante, allège après deux échecs et prévoit une semaine légère toutes les cinq semaines.",
+      "La posture (MediaPipe) et les plats (TensorFlow Lite) sont analysés sur le téléphone. Les photos de posture ne sont ni enregistrées ni envoyées, et aucune donnée ne passe par un serveur. En option, une photo de plat peut être envoyée à une IA pour estimer les grammes, si l'utilisateur ajoute sa propre clé. Un questionnaire de santé retire les exercices à risque.",
+    ],
+    features: [
+      "Surcharge progressive calculée sur les répétitions, l'effort et le repos",
+      "Démonstration animée de chaque exercice et guidage vocal",
+      "Analyse de posture en deux vues, hors ligne",
+      "Reconnaissance des plats hors ligne, avec des plats d'Afrique de l'Ouest",
+      "Plan de repas sur sept jours et liste de courses, selon les restrictions",
+      "Français, anglais, espagnol ; modes clair et sombre",
+    ],
+    stack: ["Android", "Java", "JavaScript", "MediaPipe", "TensorFlow Lite"],
+    repo: `${GH}/Cran`,
+    images: ["projets/cran-1.webp", "projets/cran-2.webp"],
+  },
 ];
 
 // le langage Vyrn et son éditeur, le lecteur de musique, puis les 30 projets Tek3 (src/data-more.js)

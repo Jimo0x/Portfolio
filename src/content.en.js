@@ -706,4 +706,20 @@ lodahs@1.0.1 (npm)
       "Debian and Arch packages and a generic archive; Windows installer for x64 and ARM64",
     ],
   },
+  "cran": {
+    tagline: "Android training app: workouts, posture and meals, with image analysis on the phone.",
+    summary: "Cran builds workouts from your goals and equipment, adjusts loads after every set, checks posture from the front and the side, and recognises meals, with no account and no server.",
+    body: [
+      "Cran splits the week between strength, volume, HIIT, endurance and reconditioning, according to how much each goal matters. After every set, you log the reps and how hard it felt; the app works out the next load, goes lighter after two failures and plans a light week every five weeks.",
+      "Posture (MediaPipe) and meals (TensorFlow Lite) are analysed on the phone. Posture photos are neither saved nor sent, and no data goes through a server. As an option, a meal photo can be sent to an AI to estimate the grams, if the user adds their own key. A health questionnaire removes risky exercises.",
+    ],
+    features: [
+      "Progressive overload based on reps, effort and rest",
+      "Animated demonstration of every exercise and voice guidance",
+      "Two-view posture check, offline",
+      "Offline meal recognition, including West African dishes",
+      "Seven-day meal plan and shopping list that follow dietary restrictions",
+      "French, English and Spanish; light and dark modes",
+    ],
+  },
 };
