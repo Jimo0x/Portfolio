@@ -715,9 +715,11 @@ lodahs@1.0.1 (npm)
     ],
     features: [
       "Progressive overload based on reps, effort and rest",
-      "Animated demonstration of every exercise and voice guidance",
+      "Camera rep counting, with spoken technique cues",
+      "Animated demonstration of every exercise, with the mistake to avoid",
       "Two-view posture check, offline",
-      "Offline meal recognition, including West African dishes",
+      "Offline meal recognition and the FAO table of West African foods",
+      "In-app updates from GitHub releases",
       "Seven-day meal plan and shopping list that follow dietary restrictions",
       "French, English and Spanish; light and dark modes",
     ],

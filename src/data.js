@@ -240,9 +240,11 @@ lodahs@1.0.1 (npm)
     ],
     features: [
       "Surcharge progressive calculée sur les répétitions, l'effort et le repos",
-      "Démonstration animée de chaque exercice et guidage vocal",
+      "Comptage des répétitions par la caméra, avec conseils de technique à voix haute",
+      "Démonstration animée de chaque exercice, avec l'erreur à éviter",
       "Analyse de posture en deux vues, hors ligne",
-      "Reconnaissance des plats hors ligne, avec des plats d'Afrique de l'Ouest",
+      "Reconnaissance des plats hors ligne et table FAO des aliments d'Afrique de l'Ouest",
+      "Mise à jour depuis l'application, à partir des versions GitHub",
       "Plan de repas sur sept jours et liste de courses, selon les restrictions",
       "Français, anglais, espagnol ; modes clair et sombre",
     ],
